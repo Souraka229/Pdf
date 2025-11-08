@@ -1,0 +1,17 @@
+{
+  "name": "zip-to-pdf-converter",
+  "version": "1.0.0",
+  "description": "Convertit une structure ZIP en PDF organisé",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "create-example": "node createExampleZip.js",
+    "process-existing": "node processExistingZip.js"
+  },
+  "dependencies": {
+    "jszip": "^3.10.1",
+    "pdfkit": "^0.14.0",
+    "fs-extra": "^11.1.1",
+    "path": "^0.12.7"
+  }
+}
